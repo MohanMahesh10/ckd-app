@@ -1,0 +1,48 @@
+{% extends 'main.html' %}
+{% block content %}
+<div class="row" style="margin-bottom: 477px;">
+  <div class="col-md-3"></div>
+  <div class="col-md-6">
+      {% if pred == 1 %}
+          <div class="jumbotron">
+              <h1 class="display-4">Kidney Disease Detected</h1>
+              <p class="lead">It is highly recommended that you consult a healthcare professional immediately to assess the condition and determine the best course of action.</p>
+              <hr class="my-4">
+              <p>Kidney disease can progress over time, and early medical intervention is crucial for managing the symptoms and slowing down the progression of the disease.</p>
+              <h4>Recommended Precautions:</h4>
+              <ul>
+                  <li><strong>Consult a Nephrologist:</strong> Schedule an appointment with a specialist for a thorough evaluation of your kidney health.</li>
+                  <li><strong>Maintain a Balanced Diet:</strong> Follow a kidney-friendly diet, low in sodium, potassium, and phosphorus. Limit protein intake as advised by your doctor.</li>
+                  <li><strong>Stay Hydrated:</strong> Drink adequate fluids, but consult your doctor about the right amount of water intake based on your condition.</li>
+                  <li><strong>Monitor Blood Pressure:</strong> Keep track of your blood pressure regularly and ensure it stays within the recommended range.</li>
+                  <li><strong>Manage Blood Sugar Levels:</strong> If you have diabetes, work with your healthcare team to maintain proper glucose control.</li>
+                  <li><strong>Avoid Over-the-Counter Medications:</strong> Certain pain relievers and non-prescription drugs can damage your kidneys. Consult your doctor before taking any medications.</li>
+                  <li><strong>Regular Checkups:</strong> Schedule regular follow-ups with your doctor to monitor your kidney function and adjust treatment as necessary.</li>
+                  <li><strong>Avoid Smoking and Alcohol:</strong> Both can worsen kidney disease and overall health. Quitting smoking and limiting alcohol consumption is essential.</li>
+                  <li><strong>Exercise Regularly:</strong> Engage in moderate physical activity to maintain overall health, but consult your doctor about safe exercises for your condition.</li>
+              </ul>
+              <p class="lead">For more information, consult your healthcare provider or visit the World Health Organization's website for further guidance on managing kidney disease.</p>
+              <p class="lead">
+                  <a class="btn btn-primary btn-lg" href="https://www.who.int/" role="button">Learn More</a>
+              </p>
+          </div>
+            {% else %}
+                <div class="jumbotron">
+  <h1 class="display-4">Great! You are Healthy</h1>
+  <p class="lead">You are Absolutely Alright ! There is no Marks for Kidney Disease. Enjot=y you life with full of Happiness.</p>
+  <hr class="my-4">
+  <p>Be careful at your health. Nothing is important than your health.</p>
+  <p class="lead">
+    <a class="btn btn-primary btn-lg" href="https://www.who.int/" role="button">Learn more</a>
+  </p>
+</div>
+            {% endif %}
+            <div class="row">
+                <div class="col-md-4"></div>
+                <div class="col-md-4"><a href="{{ url_for('home') }}" class="btn btn-block btn-primary">Back to Home</a></div>
+                <div class="col-md-4"></div>
+            </div>
+        </div>
+        <div class="col-md-3"></div>
+    </div>
+{% endblock %}

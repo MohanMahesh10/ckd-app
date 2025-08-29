@@ -1,0 +1,186 @@
+{% extends 'main.html' %}
+{% block content %}
+{% if message %}
+    <div class="alert alert-danger">{{ message }}</div>
+{% endif %}
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="description" content="">
+    <meta name="author" content="">
+
+    <title>Kidney Disease Prediction</title>
+
+    <!-- Bootstrap core CSS -->
+    <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Custom styles -->
+    <style>
+      body {
+        background-color: #f5f5f5;
+        font-family: 'Arial', sans-serif;
+      }
+      .jumbotron {
+        background-color: #004d99;
+        color: white;
+        border-radius: 10px;
+      }
+      .btn-primary {
+        background-color: #007bff;
+        border-color: #007bff;
+        transition: background-color 0.3s ease;
+      }
+      .btn-primary:hover {
+        background-color: #0056b3;
+      }
+      .btn-secondary {
+        background-color: #6c757d;
+        border-color: #6c757d;
+      }
+      .card {
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        transition: transform 0.2s ease;
+      }
+      .card:hover {
+        transform: translateY(-10px);
+      }
+      .rounded-circle {
+        border: 3px solid #007bff;
+      }
+      .featurette-divider {
+        border-color: #007bff;
+      }
+      h1, h2, h3 {
+        font-family: 'Roboto', sans-serif;
+      }
+      .featurette-heading {
+        font-weight: bold;
+        font-size: 2rem;
+        color: #004d99;
+      }
+      .lead {
+        font-size: 1.1rem;
+      }
+    </style>
+  </head>
+  <body>
+    
+    <main role="main">
+
+      <!-- Hero Section -->
+      <section class="jumbotron p-4 p-md-5 text-center">
+        <div class="container">
+          <h1 class="jumbotron-heading">Chronic Kidney Disease Prediction</h1>
+          <p class="lead">Chronic kidney disease (CKD) is a critical health problem. This project uses machine learning to predict CKD using a small subset of features.</p>
+          <p>
+            <a href="https://www.mayoclinic.org/diseases-conditions/chronic-kidney-disease/symptoms-causes/syc-20354521" class="btn btn-primary my-2">Read More about the Disease</a>
+          </p>
+        </div>
+      </section>
+
+      <!-- Card Section -->
+      <div class="row mb-4">
+        <div class="col-md-6">
+          <div class="card mb-4 h-md-250">
+            <div class="card-body">
+              <strong class="d-inline-block mb-2 text-primary">Machine Learning</strong>
+              <h3 class="mb-0">
+                <a class="text-dark" href="#">Random Forest</a>
+              </h3>
+              <div class="mb-1 text-muted">For Regression & Classification</div>
+              <p class="card-text">Random forest is a supervised learning algorithm... that builds multiple decision trees and merges them to get more accurate predictions.</p>
+              <a href="#">Continue reading</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="card mb-4 h-md-250">
+            <div class="card-body">
+              <strong class="d-inline-block mb-2 text-success">Model & Algorithm</strong>
+              <h3 class="mb-0">
+                <a class="text-dark" href="#">XGBoost</a>
+              </h3>
+              <div class="mb-1 text-muted">Gradient Boosting Machine</div>
+              <p class="card-text">XGBoost dominates applied machine learning and is used for structured data and tabular predictions.</p>
+              <a href="#">Continue reading</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Info Section -->
+      <div class="container marketing">
+        <div class="row">
+          <div class="col-lg-4 text-center">
+            <img class="rounded-circle" src="https://cdn.icon-icons.com/icons2/2593/PNG/512/data_icon_154512.png" alt="Dataset" width="140" height="140">
+            <h2>Data-Set</h2>
+            <p>We used Kaggle's Chronic Kidney Disease Prediction dataset with 1338 records, classified, preprocessed, and analyzed.</p>
+            <p><a class="btn btn-secondary" href="#" role="button">View details &raquo;</a></p>
+          </div>
+          <div class="col-lg-4 text-center">
+            <img class="rounded-circle" src="https://www.edureka.co/blog/wp-content/uploads/2019/01/Classification-Random-Forest-Random-Forest-In-R-Edureka-2-381x300.png" alt="Algorithm" width="140" height="140">
+            <h2>Algorithm</h2>
+            <p>Random Forest is a powerful supervised learning technique for classification and regression tasks in machine learning.</p>
+            <p><a class="btn btn-secondary" href="#" role="button">View details &raquo;</a></p>
+          </div>
+          <div class="col-lg-4 text-center">
+            <img class="rounded-circle" src="https://cdn.pixabay.com/photo/2016/05/25/13/18/target-1414775_960_720.png" alt="Accuracy" width="140" height="140">
+            <h2>Accuracy</h2>
+            <p>Our XGBoost model achieves an accuracy of <b>98%</b> after thorough modeling.</p>
+            <p><a class="btn btn-secondary" href="#" role="button">View details &raquo;</a></p>
+          </div>
+        </div>
+
+        <!-- Featurettes -->
+        <hr class="featurette-divider">
+
+        <div class="row featurette">
+          <div class="col-md-12">
+            <h2 class="featurette-heading">How It Works</h2>
+            <p class="lead">This prediction model can be deployed in healthcare applications to determine the likelihood of CKD, improving early diagnosis and treatment options.</p>
+          </div>
+        </div>
+
+        <hr class="featurette-divider">
+
+        <div class="row featurette">
+          <div class="col-md-12">
+            <h2 class="featurette-heading">Conflicts & Modifications</h2>
+            <p class="lead">When deploying with Flask, ensure consistent installation of TensorFlow and Python versions to avoid compatibility issues.</p>
+          </div>
+        </div>
+
+        <hr class="featurette-divider">
+
+        <div class="row featurette">
+          <div class="col-md-12">
+            <h2 class="featurette-heading">Future Implementations</h2>
+            <p class="lead">Consider using Django for a more robust deployment. Future work includes processing X-Ray images for disease detection.</p>
+          </div>
+        </div>
+
+        <hr class="featurette-divider">
+      </div>
+      
+      <!-- Final Call to Action -->
+      <section class="jumbotron p-3 p-md-5 text-center">
+        <div class="container">
+          <h1 class="jumbotron-heading">Chronic Kidney Disease Prediction</h1>
+          <p class="lead">Explore our machine learning project to predict chronic kidney disease efficiently using minimal features.</p>
+          <p>
+            <a href="{{ url_for('kidneyPage') }}" class="btn btn-primary my-2">Check out the Project</a>
+          </p>
+        </div>
+      </section>
+      
+    </main>
+
+    <!-- Bootstrap core JavaScript -->
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+  </body>
+</html>
+
+{% endblock %}

@@ -1,0 +1,7 @@
+numpy
+flask
+tensorflow
+pillow
+cryptography
+flask-cors
+scikit-learn

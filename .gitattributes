@@ -1,0 +1,14 @@
+*.bin filter=lfs diff=lfs merge=lfs -text
+*.h5 filter=lfs diff=lfs merge=lfs -text
+*.keras filter=lfs diff=lfs merge=lfs -text
+saved_model.pb filter=lfs diff=lfs merge=lfs -text
+CKDP/CKDP/models/* filter=lfs diff=lfs merge=lfs -text
+kidney-ui/public/model/* filter=lfs diff=lfs merge=lfs -text
+kidney-ui/public/tabular/* filter=lfs diff=lfs merge=lfs -text
+*.pkl filter=lfs diff=lfs merge=lfs -text
+*.zip filter=lfs diff=lfs merge=lfs -text
+*.pdf filter=lfs diff=lfs merge=lfs -text
+*.ipynb filter=lfs diff=lfs merge=lfs -text
+*.csv filter=lfs diff=lfs merge=lfs -text
+*.pt filter=lfs diff=lfs merge=lfs -text
+*.onnx filter=lfs diff=lfs merge=lfs -text

@@ -1,0 +1,23 @@
+@"
+# Python
+CKDP/CKDP/.venv/
+CKDP/CKDP/__pycache__/
+CKDP/CKDP/*.pyc
+
+# Node
+kidney-ui/node_modules/
+kidney-ui/dist/
+
+# Env / local
+**/.env
+*.log
+
+# Artifacts and heavy files
+*.zip
+*.ipynb_checkpoints/
+CKDP/CKDP/Python Notebooks/
+CKDP/CKDP/Customer-Segmentation-main/
+CKDP/CKDP/*.pdf
+*.DS_Store
+Thumbs.db
+"@ | Set-Content -Path ".gitignore"

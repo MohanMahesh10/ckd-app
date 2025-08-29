@@ -1,0 +1,272 @@
+{% extends 'main.html' %}
+{% block content %}
+
+<div class="row" style="margin-bottom: 125px;">
+    <div class="col-md-2"></div>
+    <div class="col-md-8">
+        <center>
+            <h1>Kidney Disease Predictor</h1>
+        </center>
+        <div class="card card-body" style="border: 1px solid black;">
+            <form class="form-horizontal" action="{{ url_for('predictPage') }}" method="POST">
+                <div class="row">
+                    <div class="col-md-4">
+                        <div class="form-group">
+                            <input style="border: 1px solid black;" class="form-control" type="text" name="age"
+                                placeholder="age">
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="form-group">
+                            <input style="border: 1px solid black;" class="form-control" type="text" name="bp"
+                                placeholder="bp">
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="form-group">
+                            <input style="border: 1px solid black;" class="form-control" type="text" name="sg"
+                                placeholder="sg">
+                        </div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-md-4">
+                        <div class="form-group">
+                            <input style="border: 1px solid black;" class="form-control" type="text" name="al"
+                                placeholder="al">
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="form-group">
+                            <input style="border: 1px solid black;" class="form-control" type="text" name="su"
+                                placeholder="su">
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="form-group">
+                            <input style="border: 1px solid black;" class="form-control" type="text" name="rbc"
+                                placeholder="rbc">
+                        </div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-md-4">
+                        <div class="form-group">
+                            <input style="border: 1px solid black;" class="form-control" type="text" name="pc"
+                                placeholder="pc">
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="form-group">
+                            <input style="border: 1px solid black;" class="form-control" type="text" name="pcc"
+                                placeholder="pcc">
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="form-group">
+                            <input style="border: 1px solid black;" class="form-control" type="text" name="ba"
+                                placeholder="ba">
+                        </div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-md-4">
+                        <div class="form-group">
+                            <input style="border: 1px solid black;" class="form-control" type="text" name="bgr"
+                                placeholder="bgr">
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="form-group">
+                            <input style="border: 1px solid black;" class="form-control" type="text" name="bu"
+                                placeholder="bu">
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="form-group">
+                            <input style="border: 1px solid black;" class="form-control" type="text" name="sc"
+                                placeholder="sc">
+                        </div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-md-4">
+                        <div class="form-group">
+                            <input style="border: 1px solid black;" class="form-control" type="text" name="sod"
+                                placeholder="sod">
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="form-group">
+                            <input style="border: 1px solid black;" class="form-control" type="text" name="pot"
+                                placeholder="pot">
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="form-group">
+                            <input style="border: 1px solid black;" class="form-control" type="text" name="hemo"
+                                placeholder="hemo">
+                        </div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-md-4">
+                        <div class="form-group">
+                            <input style="border: 1px solid black;" class="form-control" type="text" name="pcv"
+                                placeholder="pcv">
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="form-group">
+                            <input style="border: 1px solid black;" class="form-control" type="text" name="wc"
+                                placeholder="wc">
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="form-group">
+                            <input style="border: 1px solid black;" class="form-control" type="text" name="rc"
+                                placeholder="rc">
+                        </div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-md-4">
+                        <div class="form-group">
+                            <input style="border: 1px solid black;" class="form-control" type="text" name="htn"
+                                placeholder="htn">
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="form-group">
+                            <input style="border: 1px solid black;" class="form-control" type="text" name="dm"
+                                placeholder="dm">
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="form-group">
+                            <input style="border: 1px solid black;" class="form-control" type="text" name="cad"
+                                placeholder="cad">
+                        </div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-md-4">
+                        <div class="form-group">
+                            <input style="border: 1px solid black;" class="form-control" type="text" name="appet"
+                                placeholder="appet">
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="form-group">
+                            <input style="border: 1px solid black;" class="form-control" type="text" name="pe"
+                                placeholder="pe">
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="form-group">
+                            <input style="border: 1px solid black;" class="form-control" type="text" name="ane"
+                                placeholder="ane">
+                        </div>
+                    </div>
+                </div>
+                <input type="submit" class="btn btn-info btn-block" value="Predict">
+            </form>
+        </div>
+    </div>
+    <div class="col-md-2"></div>
+</div> <br>
+<div class="text-center" style="margin-bottom: 20px;">
+    <a class="btn btn-primary" href="{{ url_for('kidney_image') }}">Try Image-based Prediction</a>
+  </div>
+<h1 style="text-align: center"> Sample-Inputs in the Data Set</h1> <br>
+
+<table class="table">
+    <thead>
+        <tr>
+            <th scope="col">age</th>
+            <th scope="col">bp</th>
+            <th scope="col">sg</th>
+            <th scope="col">al</th>
+            <th scope="col">su</th>
+            <th scope="col">rbc</th>
+            <th scope="col">pc</th>
+            <th scope="col">pcc</th>
+            <th scope="col">ba</th>
+            <th scope="col">bgr</th>
+            <th scope="col">bu</th>
+            <th scope="col">sc</th>
+            <th scope="col">sod</th>
+            <th scope="col">pot</th>
+            <th scope="col">hemo</th>
+            <th scope="col">pcv</th>
+            <th scope="col">wc</th>
+            <th scope="col">rc</th>
+            <th scope="col">htn</th>
+            <th scope="col">dm</th>
+            <th scope="col">cad</th>
+            <th scope="col">appet</th>
+            <th scope="col">pe</th>
+            <th scope="col">ane</th>
+            <th scope="col">Disease</th>
+        </tr>
+    </thead>
+    <!-- 58.0,80.0,1.025,0.0,0.0,0,0,0,0,131.0,18.0,1.1,141.0,3.5,15.8,53,6800,6.1,0,0,0,1,0,0 -->
+    <tbody>
+        <tr>
+            <td>58</td>
+            <td>80</td>
+            <td>1.025</td>
+            <td>0</td>
+            <td>0</td>
+            <td>0</td>
+            <td>0</td>
+            <td>0</td>
+            <td>0</td>
+            <td>131</td>
+            <td>18</td>
+            <td>1.1</td>
+            <td>141</td>
+            <td>3.5</td>
+            <td>15.8</td>
+            <td>53</td>
+            <td>6800</td>
+            <td>6.1</td>
+            <td>1</td>
+            <td>0</td>
+            <td>0</td>
+            <td>0</td>
+            <td>1</td>
+            <td>0</td>
+            <td>No Disease</td>
+        </tr>
+        <tr>
+            <td>48</td>
+            <td>70</td>
+            <td>1.005</td>
+            <td>4</td>
+            <td>0</td>
+            <td>0</td>
+            <td>1</td>
+            <td>1</td>
+            <td>0</td>
+            <td>117</td>
+            <td>56</td>
+            <td>3.8</td>
+            <td>111</td>
+            <td>2.5</td>
+            <td>11.2</td>
+            <td>32</td>
+            <td>6700</td>
+            <td>3.9</td>
+            <td>1</td>
+            <td>0</td>
+            <td>0</td>
+            <td>0</td>
+            <td>1</td>
+            <td>1</td>
+            <td>Disease Present</td>
+        </tr>
+    </tbody>
+</table>
+
+{% endblock %}
